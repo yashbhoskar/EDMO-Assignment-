@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 transcript.txt
 EDMO-Demo-Transcript.txt
+
+.env.example
